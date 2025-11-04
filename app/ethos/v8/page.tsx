@@ -39,16 +39,11 @@ export default function EthosV8Page() {
               In the early 2010s, a friend built a thriving business selling office chairs on Amazon.
               He became one of the platform's largest sellers, with thousands of customers and steady growth.
             </p>
-            <p className="text-fd-muted-foreground leading-relaxed mb-4">
+            <p className="text-fd-muted-foreground leading-relaxed">
               Then Amazon struck. They traced his supply chain, sourced the same chairs from his manufacturer,
               and launched them under Amazon Basics at a price lower than his cost. Overnight, his business
-              disappeared. Years of work, customer trust, and expertise—wiped out by a platform that could
+              disappeared. Years of work, customer trust, and expertise, wiped out by a platform that could
               copy what worked and crush the original creator.
-            </p>
-            <p className="text-fd-muted-foreground leading-relaxed">
-              This isn't just his story. A leather bag maker does $35,000 monthly on Amazon. After referral
-              fees, sponsored ads, and FBA costs, Amazon takes $9,450—27% of her revenue. Year one: $113,400
-              in fees. Year five: $567,000. That's not payment for infrastructure. That's rent for being discovered.
             </p>
           </div>
 
@@ -61,8 +56,8 @@ export default function EthosV8Page() {
               own infrastructure that connected to every channel.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
-              This sparked the core idea: if sellers already have all the infrastructure—cart, checkout, payment
-              processing—then a marketplace doesn't need to build any of that. It just needs to connect to what
+              This sparked the core idea: if sellers already have all the infrastructure (cart, checkout, payment
+              processing), then a marketplace doesn't need to build any of that. It just needs to connect to what
               already exists. Discovery without infrastructure. Zero overhead, zero fees.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
@@ -82,7 +77,7 @@ export default function EthosV8Page() {
           <div>
             <h2 className="text-4xl font-semibold mb-4 font-instrument-serif">What if discovery didn't cost anything?</h2>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
-              Traditional marketplaces charge 10-30% per transaction because they built massive infrastructure—payment
+              Traditional marketplaces charge 10-30% per transaction because they built massive infrastructure: payment
               processing, cart systems, checkout flows, databases, fraud detection. All that overhead requires revenue.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
@@ -91,7 +86,7 @@ export default function EthosV8Page() {
               make those stores discoverable.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed">
-              That's what this is. A marketplace that works like a directory—connecting you to independent stores
+              That's what this is. A marketplace that works like a directory, connecting you to independent stores
               right here, in the conversation. Ask for a product, it appears. Pick options, add to cart, enter shipping,
               complete payment. All conversationally. When you checkout, payment goes directly to the store's account.
               We don't touch it. We don't see it. We don't take a cut. Zero transaction fees.
@@ -101,17 +96,17 @@ export default function EthosV8Page() {
           <div>
             <h2 className="text-4xl font-semibold mb-4 font-instrument-serif">The chat is the store</h2>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
-              Shopping doesn't need pages anymore. The entire experience—products, cart, checkout, payment—happens
+              Shopping doesn't need pages anymore. The entire experience (products, cart, checkout, payment) happens
               in a conversation. This is powered by MCP UI (Model Context Protocol UI), which lets AI render
               interactive store interfaces directly in chat.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
               We took a complete e-commerce storefront and broke it down into conversational components. Product
-              cards, shopping cart, checkout form, payment interface—all embedded in AI chat. Each store's full
+              cards, shopping cart, checkout form, payment interface, all embedded in AI chat. Each store's full
               checkout flow, rendered in real-time, without leaving the conversation.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed">
-              Every store runs their own platform—Openfront, Shopify, WooCommerce, whatever they want. They keep
+              Every store runs their own platform: Openfront, Shopify, WooCommerce, whatever they want. They keep
               their customer data, process payments through their own accounts, manage orders in their own system.
               We query their API and render the experience conversationally.
             </p>
@@ -138,7 +133,7 @@ export default function EthosV8Page() {
           <div>
             <h2 className="text-4xl font-semibold mb-4 font-instrument-serif">List once, appear everywhere</h2>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
-              We're standardizing the interface. Every store exposes the same API structure—products, cart, checkout,
+              We're standardizing the interface. Every store exposes the same API structure: products, cart, checkout,
               payment. Every marketplace uses the same protocol to query those stores. It's like RSS for commerce.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
@@ -162,14 +157,14 @@ export default function EthosV8Page() {
           <div>
             <h2 className="text-4xl font-semibold mb-4 font-instrument-serif">Building Openfront: the universe before the apple pie</h2>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
-              This marketplace works with any e-commerce platform—Shopify, WooCommerce, whatever. But for this
+              This marketplace works with any e-commerce platform: Shopify, WooCommerce, whatever. But for this
               model to truly work, stores need to own their infrastructure. If every store runs on proprietary
               platforms, they're dependent. Rules can change. Fees can rise. Integrations can disappear.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
               Before we could build an open source decentralized marketplace, we had to first invent the universe.
-              We built Openfront—open source e-commerce platforms for every vertical: retail, restaurants,
-              salons, barbershops, hotels. Businesses fork the code, run it themselves, modify it however they
+              We built Openfront: open source e-commerce platforms for every vertical including retail, restaurants,
+              salons, barbershops, and hotels. Businesses fork the code, run it themselves, modify it however they
               want. True ownership.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed">
@@ -196,7 +191,7 @@ export default function EthosV8Page() {
               with Amazon because they have millions of sellers and customers. The network is the moat.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed">
-              But when stores aren't locked in, when there's no central database, when anyone can fork the code—network
+              But when stores aren't locked in, when there's no central database, when anyone can fork the code, network
               effects work differently. Stores exist independently. Customers can find them through any marketplace.
               Multiple marketplaces can list the same stores for different audiences. Power distributes instead of
               concentrating. Domain expertise becomes the moat, not infrastructure.
@@ -206,7 +201,7 @@ export default function EthosV8Page() {
           <div>
             <h2 className="text-4xl font-semibold mb-4 font-instrument-serif">What we actually provide</h2>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
-              Marketplaces claim they provide value through infrastructure—payment processing, fraud detection,
+              Marketplaces claim they provide value through infrastructure: payment processing, fraud detection,
               customer service. But that's just overhead they built to justify their fees. The real value is curation.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
@@ -215,7 +210,7 @@ export default function EthosV8Page() {
               That's the actual value.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed">
-              The stores in this marketplace are in our configuration file—you can view it on GitHub. We've personally
+              The stores in this marketplace are in our configuration file, which you can view on GitHub. We've personally
               used these stores, checked their shipping, verified their customer service. That's what we provide:
               a signal that these stores are worth your time. If you find a store here and later buy directly from
               them, we don't get a cut. We're not rent-seeking. We're providing discovery.
@@ -228,16 +223,21 @@ export default function EthosV8Page() {
               <strong>"If you charge zero fees, how do you make money?"</strong>
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
-              We don't, yet. Right now this is a demonstration that the model works. Our business is building
-              Openfront—the platforms that businesses actually own. This marketplace proves that ownable platforms
-              can connect without rent-seeking middlemen.
+              We sell the software. Our business is Openfront: open source e-commerce platforms for every vertical
+              that businesses can truly own. Retail stores, restaurants, salons, barbershops, hotels. Each one comes
+              with the complete source code, can be self-hosted or hosted with us, and includes built-in AI that
+              understands your entire business.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
-              Long-term, marketplace operators could charge stores a flat monthly fee for inclusion or earn affiliate
-              commissions from sales. The point is: the revenue model doesn't require transaction fees because the
-              infrastructure doesn't require overhead. We're connecting to platforms that merchants already run—whether
-              they're hosting with us or self-hosting Openfront. The infrastructure already exists. We just make it
-              discoverable.
+              This marketplace doesn't charge transaction fees because it doesn't need to. The infrastructure already
+              exists in the stores themselves. We're providing discovery, not infrastructure. That changes the economics
+              entirely. We may add flat listing fees for stores or affiliate commissions in the future, but transaction
+              fees aren't necessary when you're not building and maintaining the entire commerce stack.
+            </p>
+            <p className="text-fd-muted-foreground leading-relaxed mb-4">
+              Our revenue comes from selling Openfront platforms to businesses who want true ownership. The marketplace
+              demonstrates what's possible when businesses own their infrastructure: decentralized commerce that works
+              without rent-seeking middlemen. The more businesses that run Openfront, the more powerful this model becomes.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
               <strong>"What stops you from becoming the next Amazon?"</strong>
@@ -272,13 +272,13 @@ export default function EthosV8Page() {
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
               <strong>If you want to build a marketplace:</strong> Fork this code. Add stores that matter to your
-              community. Deploy it. Any store exposing the standard interface automatically works—no custom integrations
+              community. Deploy it. Any store exposing the standard interface automatically works, no custom integrations
               required. You don't need permission, capital, or technical infrastructure. Your competitive advantage
               is knowing which stores to trust, not building infrastructure.
             </p>
             <p className="text-fd-muted-foreground leading-relaxed mb-4">
               <strong>If you're shopping:</strong> Know that when you buy from a store in this marketplace, your data
-              goes directly to them—not to a central database. No cross-store tracking. No behavior profiling.
+              goes directly to them, not to a central database. No cross-store tracking. No behavior profiling.
               No data reselling. Just a direct connection between you and the business you're buying from, facilitated
               through a conversational interface.
             </p>
